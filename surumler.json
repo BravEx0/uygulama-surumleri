@@ -1,1 +1,16 @@
-{}
+{
+    "hizlinot":  {
+                     "kod":  8,
+                     "surum":  "1.6.1",
+                     "notlar":  "Hatırlatıcı alarmı (Samsung Reminder gibi) ve otomatik güncelleme",
+                     "tarih":  "2026-12-13 01:03",
+                     "tam":  {
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.6.1/HizliNot-1.6.1-tam.apk",
+                                 "sha256":  "556bd16b6a74879dfdabbde1044dfbb3b42332f76e5fddfe217034d52a406df6"
+                             },
+                     "sade":  {
+                                  "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.6.1/HizliNot-1.6.1-sade.apk",
+                                  "sha256":  "70e54e797d7adf3daf608b1e193708098dddf5977fbb87b467115e4f473291c5"
+                              }
+                 }
+}
