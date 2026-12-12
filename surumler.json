@@ -12,5 +12,15 @@
                                   "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.6.1/HizliNot-1.6.1-sade.apk",
                                   "sha256":  "70e54e797d7adf3daf608b1e193708098dddf5977fbb87b467115e4f473291c5"
                               }
+                 },
+    "akilliev":  {
+                     "kod":  2003,
+                     "surum":  "1.2.0",
+                     "notlar":  "Otomatik güncelleme",
+                     "tarih":  "2026-12-13 01:05",
+                     "apk":  {
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.2.0/AkilliEv-1.2.0.apk",
+                                 "sha256":  "a9b06a320ccbc1d2b525b8f93a30abef78f0c36f3e45ec611c2c9b7fb4eab00d"
+                             }
                  }
 }
