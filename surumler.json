@@ -1,14 +1,4 @@
 {
-    "akilliev":  {
-                     "kod":  2003,
-                     "surum":  "1.2.0",
-                     "notlar":  "Otomatik güncelleme",
-                     "tarih":  "2026-12-13 01:05",
-                     "apk":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.2.0/AkilliEv-1.2.0.apk",
-                                 "sha256":  "a9b06a320ccbc1d2b525b8f93a30abef78f0c36f3e45ec611c2c9b7fb4eab00d"
-                             }
-                 },
     "hizlinot":  {
                      "kod":  9,
                      "surum":  "1.6.2",
@@ -22,5 +12,15 @@
                                   "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.6.2/HizliNot-1.6.2-sade.apk",
                                   "sha256":  "4d71530a3ab70700913d561f8857a4810658c03ca1394819e7a739751fe3adce"
                               }
+                 },
+    "akilliev":  {
+                     "kod":  2004,
+                     "surum":  "1.3.0",
+                     "notlar":  "Sınırsız cihaz, otomatik keşif, odalar, kurallar ve zamanlayıcı, enerji, widget, robot süpürge, bilgisayar: ses/medya/parlaklık/süreçler/pano, yeni ikon",
+                     "tarih":  "2026-12-13 15:14",
+                     "apk":  {
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.3.0/AkilliEv-1.3.0.apk",
+                                 "sha256":  "879e14efdcb2d53980d4847f8e76d9dc3bc09b83e5531ded38b1ddd009b25a78"
+                             }
                  }
 }
