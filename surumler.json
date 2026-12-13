@@ -1,18 +1,4 @@
 {
-    "hizlinot":  {
-                     "kod":  8,
-                     "surum":  "1.6.1",
-                     "notlar":  "Hatırlatıcı alarmı (Samsung Reminder gibi) ve otomatik güncelleme",
-                     "tarih":  "2026-12-13 01:03",
-                     "tam":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.6.1/HizliNot-1.6.1-tam.apk",
-                                 "sha256":  "556bd16b6a74879dfdabbde1044dfbb3b42332f76e5fddfe217034d52a406df6"
-                             },
-                     "sade":  {
-                                  "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.6.1/HizliNot-1.6.1-sade.apk",
-                                  "sha256":  "70e54e797d7adf3daf608b1e193708098dddf5977fbb87b467115e4f473291c5"
-                              }
-                 },
     "akilliev":  {
                      "kod":  2003,
                      "surum":  "1.2.0",
@@ -22,5 +8,19 @@
                                  "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.2.0/AkilliEv-1.2.0.apk",
                                  "sha256":  "a9b06a320ccbc1d2b525b8f93a30abef78f0c36f3e45ec611c2c9b7fb4eab00d"
                              }
+                 },
+    "hizlinot":  {
+                     "kod":  9,
+                     "surum":  "1.6.2",
+                     "notlar":  "Kilitliyken tam ekran hatırlatıcı, saate bildirim, izin uyarıları, 20:00 mesai uyarısı düzeltmeleri, yeni ikon",
+                     "tarih":  "2026-12-13 15:13",
+                     "tam":  {
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.6.2/HizliNot-1.6.2-tam.apk",
+                                 "sha256":  "384a3d35d6dd29decc4178694c8e537c7b3d0587bf40c38e5ef0754c8db90bc3"
+                             },
+                     "sade":  {
+                                  "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.6.2/HizliNot-1.6.2-sade.apk",
+                                  "sha256":  "4d71530a3ab70700913d561f8857a4810658c03ca1394819e7a739751fe3adce"
+                              }
                  }
 }
