@@ -14,13 +14,13 @@
                               }
                  },
     "akilliev":  {
-                     "kod":  2013,
-                     "surum":  "1.4.6",
-                     "notlar":  "Kamera Aç/Kapat prizin USB çıkışına bağlanır, bilgisayar prizinin ana çıkışı korunur",
-                     "tarih":  "2026-12-14 18:40",
+                     "kod":  2014,
+                     "surum":  "1.4.7",
+                     "notlar":  "Yeni yatay düzen (tek sol ray), kamera kapalı/yayın yok mesajları, alarm susunca titreşim de duruyor, merkez ses dinleme",
+                     "tarih":  "2026-12-14 22:12",
                      "apk":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.6/AkilliEv-1.4.6.apk",
-                                 "sha256":  "50d59fa063ab3093533ab4fb1378df2b9e3d0b8ac1731b7f4ebd1a1548e0b262"
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.7/AkilliEv-1.4.7.apk",
+                                 "sha256":  "166d74647e24454095f93570b78e10753b4eebdf45183076f1ade1dbbbb1ebe0"
                              }
                  }
 }
