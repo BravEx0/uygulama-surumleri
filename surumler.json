@@ -14,13 +14,13 @@
                               }
                  },
     "akilliev":  {
-                     "kod":  2007,
-                     "surum":  "1.4.0",
-                     "notlar":  "Ampul: renk, beyaz tonu, parlaklık ve beyaz/renk modu (Renk ve ışık düğmesi)",
-                     "tarih":  "2026-12-14 03:42",
+                     "kod":  2008,
+                     "surum":  "1.4.1",
+                     "notlar":  "Takılma giderildi, yeni üst geçiş çubuğu ve büyük kutucuklar, çift yönlü pano (ajan 1.6), ampul parlaklığı kaldırıldı, kamera kartında kurulum açıklaması",
+                     "tarih":  "2026-12-14 15:56",
                      "apk":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.0/AkilliEv-1.4.0.apk",
-                                 "sha256":  "fe0f3e2f40349d257f55bbc0685661a2b2c24952ea3a2356fab86dbe93f579a1"
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.1/AkilliEv-1.4.1.apk",
+                                 "sha256":  "80000f918c433dbc5acd13a0a888d4bdccb5ae62b7d8ac9c397489f04adfcea0"
                              }
                  }
 }
