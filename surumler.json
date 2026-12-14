@@ -14,13 +14,13 @@
                               }
                  },
     "akilliev":  {
-                     "kod":  2008,
-                     "surum":  "1.4.1",
-                     "notlar":  "Takılma giderildi, yeni üst geçiş çubuğu ve büyük kutucuklar, çift yönlü pano (ajan 1.6), ampul parlaklığı kaldırıldı, kamera kartında kurulum açıklaması",
-                     "tarih":  "2026-12-14 15:56",
+                     "kod":  2009,
+                     "surum":  "1.4.2",
+                     "notlar":  "Kamera canlı görüntü (RTSP), PhoneBox tarzı yatay düzen",
+                     "tarih":  "2026-12-14 16:21",
                      "apk":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.1/AkilliEv-1.4.1.apk",
-                                 "sha256":  "80000f918c433dbc5acd13a0a888d4bdccb5ae62b7d8ac9c397489f04adfcea0"
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.2/AkilliEv-1.4.2.apk",
+                                 "sha256":  "3cd993d86ec2e4076c1f3edb50c6e40379a6065fa9e5ab72e2fac1d7c57e7cf4"
                              }
                  }
 }
