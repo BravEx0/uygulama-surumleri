@@ -14,13 +14,13 @@
                               }
                  },
     "akilliev":  {
-                     "kod":  2009,
-                     "surum":  "1.4.2",
-                     "notlar":  "Kamera canlı görüntü (RTSP), PhoneBox tarzı yatay düzen",
-                     "tarih":  "2026-12-14 16:21",
+                     "kod":  2010,
+                     "surum":  "1.4.3",
+                     "notlar":  "Açılış hatası düzeltildi",
+                     "tarih":  "2026-12-14 17:04",
                      "apk":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.2/AkilliEv-1.4.2.apk",
-                                 "sha256":  "3cd993d86ec2e4076c1f3edb50c6e40379a6065fa9e5ab72e2fac1d7c57e7cf4"
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.3/AkilliEv-1.4.3.apk",
+                                 "sha256":  "3c449082d95b5437a981faffb316ca4e643079c2e723d556b3ad95039fdf2237"
                              }
                  }
 }
