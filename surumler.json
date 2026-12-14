@@ -14,13 +14,13 @@
                               }
                  },
     "akilliev":  {
-                     "kod":  2011,
-                     "surum":  "1.4.4",
-                     "notlar":  "Kamera görüntüsü zaman aşımı ve hata mesajları, doğru sürüm yazısı",
-                     "tarih":  "2026-12-14 17:31",
+                     "kod":  2012,
+                     "surum":  "1.4.5",
+                     "notlar":  "Ses dinleme düzeltildi (merkez), telefonlar arası ayar eşitleme büyük mesajlarla düzeltildi, kamera: yapıştırılan adres ayrıştırma, hata mesajları, kamera prizi Aç/Kapat",
+                     "tarih":  "2026-12-14 18:26",
                      "apk":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.4/AkilliEv-1.4.4.apk",
-                                 "sha256":  "7e904286d7344a5e53a34784e2b87ce3712dcf153e839b4782eb31014863750a"
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.5/AkilliEv-1.4.5.apk",
+                                 "sha256":  "89089e09df23309691b8a51231467e71f2a5cf558b6fffdb3ca3e1b450d6ee3c"
                              }
                  }
 }
