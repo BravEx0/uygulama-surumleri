@@ -14,13 +14,13 @@
                               }
                  },
     "akilliev":  {
-                     "kod":  2010,
-                     "surum":  "1.4.3",
-                     "notlar":  "Açılış hatası düzeltildi",
-                     "tarih":  "2026-12-14 17:04",
+                     "kod":  2011,
+                     "surum":  "1.4.4",
+                     "notlar":  "Kamera görüntüsü zaman aşımı ve hata mesajları, doğru sürüm yazısı",
+                     "tarih":  "2026-12-14 17:31",
                      "apk":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.3/AkilliEv-1.4.3.apk",
-                                 "sha256":  "3c449082d95b5437a981faffb316ca4e643079c2e723d556b3ad95039fdf2237"
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.4/AkilliEv-1.4.4.apk",
+                                 "sha256":  "7e904286d7344a5e53a34784e2b87ce3712dcf153e839b4782eb31014863750a"
                              }
                  }
 }
