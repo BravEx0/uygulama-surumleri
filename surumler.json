@@ -10,17 +10,17 @@
                              }
                  },
     "hizlinot":  {
-                     "kod":  10,
-                     "surum":  "1.7.0",
-                     "notlar":  "Eksi mesai: Mesai gir ekranında Ekle / Düş (eksi) seçimi, -1,5 veya \u0027eksi 1 mesai\u0027 yazımı; Mesai ekranında hafta ve ay toplamı eksileri de düşüyor",
-                     "tarih":  "2026-12-15 04:40",
+                     "kod":  11,
+                     "surum":  "1.8.0",
+                     "notlar":  "Her gece 00:00 otomatik yedek (İndirilenler/HizliNot, uygulama kapalıyken de), yeniden kurulumda yedekten geri yükleme, yedeği Drive/OneDrive\u0027a gönderme, aylık özet (gelir, gider, kalan, fazla mesai)",
+                     "tarih":  "2026-12-15 04:58",
                      "tam":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.7.0/HizliNot-1.7.0-tam.apk",
-                                 "sha256":  "87b92a588b93e1d5e3009896fbd81d78dc3e1c2887b815af07cd7d5b1a2cf29f"
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.8.0/HizliNot-1.8.0-tam.apk",
+                                 "sha256":  "80694a083f97a34c2b0b44db136a42652c5e6a047fe7273933e2cc3cf63cc67a"
                              },
                      "sade":  {
-                                  "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.7.0/HizliNot-1.7.0-sade.apk",
-                                  "sha256":  "9e4988762ca240cb10f6bb42038d6eed56cb0812424fcfd5a231af7f08e2051e"
+                                  "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.8.0/HizliNot-1.8.0-sade.apk",
+                                  "sha256":  "758b5cd43c5992720af2303d3ccb8d15c166e367cad73ef2b7226139afd22e7a"
                               }
                  }
 }
