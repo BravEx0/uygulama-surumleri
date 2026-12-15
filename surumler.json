@@ -1,18 +1,4 @@
 {
-    "hizlinot":  {
-                     "kod":  9,
-                     "surum":  "1.6.2",
-                     "notlar":  "Kilitliyken tam ekran hatırlatıcı, saate bildirim, izin uyarıları, 20:00 mesai uyarısı düzeltmeleri, yeni ikon",
-                     "tarih":  "2026-12-13 15:13",
-                     "tam":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.6.2/HizliNot-1.6.2-tam.apk",
-                                 "sha256":  "384a3d35d6dd29decc4178694c8e537c7b3d0587bf40c38e5ef0754c8db90bc3"
-                             },
-                     "sade":  {
-                                  "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.6.2/HizliNot-1.6.2-sade.apk",
-                                  "sha256":  "4d71530a3ab70700913d561f8857a4810658c03ca1394819e7a739751fe3adce"
-                              }
-                 },
     "akilliev":  {
                      "kod":  2015,
                      "surum":  "1.4.8",
@@ -22,5 +8,19 @@
                                  "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.8/AkilliEv-1.4.8.apk",
                                  "sha256":  "934866595a4f385ea89029e8c9a02eb679d30a18dbe89e496193a8f5d0724a93"
                              }
+                 },
+    "hizlinot":  {
+                     "kod":  10,
+                     "surum":  "1.7.0",
+                     "notlar":  "Eksi mesai: Mesai gir ekranında Ekle / Düş (eksi) seçimi, -1,5 veya \u0027eksi 1 mesai\u0027 yazımı; Mesai ekranında hafta ve ay toplamı eksileri de düşüyor",
+                     "tarih":  "2026-12-15 04:40",
+                     "tam":  {
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.7.0/HizliNot-1.7.0-tam.apk",
+                                 "sha256":  "87b92a588b93e1d5e3009896fbd81d78dc3e1c2887b815af07cd7d5b1a2cf29f"
+                             },
+                     "sade":  {
+                                  "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.7.0/HizliNot-1.7.0-sade.apk",
+                                  "sha256":  "9e4988762ca240cb10f6bb42038d6eed56cb0812424fcfd5a231af7f08e2051e"
+                              }
                  }
 }
