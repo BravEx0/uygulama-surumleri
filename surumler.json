@@ -1,14 +1,4 @@
 {
-    "akilliev":  {
-                     "kod":  2015,
-                     "surum":  "1.4.8",
-                     "notlar":  "1.4.8: Güncellemeleri denetle düğmesi, güvenlik (evde/dışarıda + kamera alarmı), sesli komut (Kaan, ...), Samsung klima (SmartThings), alarm titreşimi düzeltmesi",
-                     "tarih":  "2026-12-15 04:15",
-                     "apk":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.8/AkilliEv-1.4.8.apk",
-                                 "sha256":  "934866595a4f385ea89029e8c9a02eb679d30a18dbe89e496193a8f5d0724a93"
-                             }
-                 },
     "hizlinot":  {
                      "kod":  11,
                      "surum":  "1.8.0",
@@ -22,5 +12,15 @@
                                   "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.8.0/HizliNot-1.8.0-sade.apk",
                                   "sha256":  "758b5cd43c5992720af2303d3ccb8d15c166e367cad73ef2b7226139afd22e7a"
                               }
+                 },
+    "akilliev":  {
+                     "kod":  2016,
+                     "surum":  "1.4.9",
+                     "notlar":  "Bilgisayar paneli: merkez telefon ev ağında uygulamayı tarayıcıya sunar (http://\u003cmerkez-ip\u003e:8791, eşleştirme kodu ile), canlı kamera bilgisayar ajanı 1.7 + ffmpeg ile",
+                     "tarih":  "2026-12-15 12:41",
+                     "apk":  {
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.9/AkilliEv-1.4.9.apk",
+                                 "sha256":  "2d8a2a2cb90069827d0ba892803423407fca59e4f1389612beb24ee531a2f864"
+                             }
                  }
 }
