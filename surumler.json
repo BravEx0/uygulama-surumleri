@@ -14,13 +14,13 @@
                               }
                  },
     "akilliev":  {
-                     "kod":  2014,
-                     "surum":  "1.4.7",
-                     "notlar":  "Yeni yatay düzen (tek sol ray), kamera kapalı/yayın yok mesajları, alarm susunca titreşim de duruyor, merkez ses dinleme",
-                     "tarih":  "2026-12-14 22:12",
+                     "kod":  2015,
+                     "surum":  "1.4.8",
+                     "notlar":  "1.4.8: Güncellemeleri denetle düğmesi, güvenlik (evde/dışarıda + kamera alarmı), sesli komut (Kaan, ...), Samsung klima (SmartThings), alarm titreşimi düzeltmesi",
+                     "tarih":  "2026-12-15 04:15",
                      "apk":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.7/AkilliEv-1.4.7.apk",
-                                 "sha256":  "166d74647e24454095f93570b78e10753b4eebdf45183076f1ade1dbbbb1ebe0"
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.8/AkilliEv-1.4.8.apk",
+                                 "sha256":  "934866595a4f385ea89029e8c9a02eb679d30a18dbe89e496193a8f5d0724a93"
                              }
                  }
 }
