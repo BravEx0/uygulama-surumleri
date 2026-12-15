@@ -14,13 +14,13 @@
                               }
                  },
     "akilliev":  {
-                     "kod":  2018,
-                     "surum":  "1.4.11",
-                     "notlar":  "1.4.11: açılışta anında durum, uygulama açıkken 15 sn\u0027de bir durum, merkez rozeti, bilgisayar kartında 5 sn zaman aşımı",
-                     "tarih":  "2026-12-15 20:45",
+                     "kod":  2019,
+                     "surum":  "1.4.12",
+                     "notlar":  "1.4.12: kendi mesaj sunucusu ve jeton ayarı, Bağlantıyı dene düğmesi, 429 hatalarının günlükte görünmesi, düşük mesaj sıklığı, ses modeli indirme düzeltmesi",
+                     "tarih":  "2026-12-16 00:49",
                      "apk":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.11/AkilliEv-1.4.11.apk",
-                                 "sha256":  "f55a031a4b55a82a59d855c0d4c1766a1f5f0b474ba6cf1bcc51f70b0028ef18"
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.12/AkilliEv-1.4.12.apk",
+                                 "sha256":  "0b74607806a9d79857e8f2f0a0929f2e3c31c5181be734182c309d53c2e74f57"
                              }
                  }
 }
