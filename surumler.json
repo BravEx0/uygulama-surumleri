@@ -16,7 +16,7 @@
     "akilliev":  {
                      "kod":  2017,
                      "surum":  "1.4.10",
-                     "notlar":  "1.4.10: kumanda-merkez baÄŸlantÄ±sÄ± dÃ¼zeltmesi (kÃ¼Ã§Ã¼ltÃ¼lmÃ¼ÅŸ durum mesajÄ±, nabÄ±z, bekÃ§i, komut onayÄ±, baÄŸlantÄ± uyarÄ±sÄ±)",
+                     "notlar":  "1.4.10: kumanda-merkez bağlantısı düzeltmesi (küçültülmüş durum mesajı, nabız, bekçi, komut onayı, bağlantı uyarısı)",
                      "tarih":  "2026-12-15 18:48",
                      "apk":  {
                                  "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.10/AkilliEv-1.4.10.apk",
