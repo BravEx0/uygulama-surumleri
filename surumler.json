@@ -14,13 +14,13 @@
                               }
                  },
     "akilliev":  {
-                     "kod":  2017,
-                     "surum":  "1.4.10",
-                     "notlar":  "1.4.10: kumanda-merkez bağlantısı düzeltmesi (küçültülmüş durum mesajı, nabız, bekçi, komut onayı, bağlantı uyarısı)",
-                     "tarih":  "2026-12-15 18:48",
+                     "kod":  2018,
+                     "surum":  "1.4.11",
+                     "notlar":  "1.4.11: açılışta anında durum, uygulama açıkken 15 sn\u0027de bir durum, merkez rozeti, bilgisayar kartında 5 sn zaman aşımı",
+                     "tarih":  "2026-12-15 20:45",
                      "apk":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.10/AkilliEv-1.4.10.apk",
-                                 "sha256":  "3c78414183b08f728a7d8aa12ffb4778e0cd9e7647a11e82b42ec8a645f2e8a9"
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.11/AkilliEv-1.4.11.apk",
+                                 "sha256":  "f55a031a4b55a82a59d855c0d4c1766a1f5f0b474ba6cf1bcc51f70b0028ef18"
                              }
                  }
 }
