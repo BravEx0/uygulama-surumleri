@@ -1,16 +1,16 @@
 {
     "hizlinot":  {
-                     "kod":  11,
-                     "surum":  "1.8.0",
-                     "notlar":  "Her gece 00:00 otomatik yedek (İndirilenler/HizliNot, uygulama kapalıyken de), yeniden kurulumda yedekten geri yükleme, yedeği Drive/OneDrive\u0027a gönderme, aylık özet (gelir, gider, kalan, fazla mesai)",
-                     "tarih":  "2026-12-15 04:58",
+                     "kod":  12,
+                     "surum":  "1.8.1",
+                     "notlar":  "Saatte (Galaxy Watch) alarm titreşimi daha uzun ve belirgin, alarm sürerken saat bildirimi 20 saniyede bir yenilenir",
+                     "tarih":  "2026-12-16 12:40",
                      "tam":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.8.0/HizliNot-1.8.0-tam.apk",
-                                 "sha256":  "80694a083f97a34c2b0b44db136a42652c5e6a047fe7273933e2cc3cf63cc67a"
+                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.8.1/HizliNot-1.8.1-tam.apk",
+                                 "sha256":  "a80dc30936fc7b22fccba0092dc273c5a0b200782942bd518ae7cc1bce164d6b"
                              },
                      "sade":  {
-                                  "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.8.0/HizliNot-1.8.0-sade.apk",
-                                  "sha256":  "758b5cd43c5992720af2303d3ccb8d15c166e367cad73ef2b7226139afd22e7a"
+                                  "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.8.1/HizliNot-1.8.1-sade.apk",
+                                  "sha256":  "7f87c18c107d4e35b7fb55173c5c87a93c7d77a9e84019586281f7d9433bd611"
                               }
                  },
     "akilliev":  {
