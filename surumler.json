@@ -14,13 +14,13 @@
         }
     },
     "akilliev": {
-        "kod": 2020,
-        "surum": "1.5.0",
-        "notlar": "1.5.0: yatay PhoneBox arayüzü, kamera yapay zekası (kişi/poz/yatak bölgesi), sınırsız cihaz ve keşif, sahneler ve ikonlar, PC uyandırma gecikmesi ve Tanı ekranı, S24 yayın ayrımı",
-        "tarih": "2026-12-16 13:00",
+        "kod": 2021,
+        "surum": "1.5.1",
+        "notlar": "1.5.1: kamera analizi yüz modeli olmadan da çalışır, durağan kişi taraması (kamera sistemi düzeltmesi)",
+        "tarih": "2026-12-16 14:00",
         "apk": {
-            "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.5.0/AkilliEv-1.5.0.apk",
-            "sha256": "3076af33d5705bf810449650494c9ef54e09ed63a40fdda6e558960c01d5e56e"
+            "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.5.1/AkilliEv-1.5.1.apk",
+            "sha256": "0290b8c9e611b40896dc76627122f14689c90dd8908f5956a4a0fdd64b7dfb7e"
         }
     }
 }
