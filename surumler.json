@@ -1,26 +1,26 @@
 {
-    "hizlinot":  {
-                     "kod":  12,
-                     "surum":  "1.8.1",
-                     "notlar":  "Saatte (Galaxy Watch) alarm titreşimi daha uzun ve belirgin, alarm sürerken saat bildirimi 20 saniyede bir yenilenir",
-                     "tarih":  "2026-12-16 12:40",
-                     "tam":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.8.1/HizliNot-1.8.1-tam.apk",
-                                 "sha256":  "a80dc30936fc7b22fccba0092dc273c5a0b200782942bd518ae7cc1bce164d6b"
-                             },
-                     "sade":  {
-                                  "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.8.1/HizliNot-1.8.1-sade.apk",
-                                  "sha256":  "7f87c18c107d4e35b7fb55173c5c87a93c7d77a9e84019586281f7d9433bd611"
-                              }
-                 },
-    "akilliev":  {
-                     "kod":  2019,
-                     "surum":  "1.4.12",
-                     "notlar":  "1.4.12: kendi mesaj sunucusu ve jeton ayarı, Bağlantıyı dene düğmesi, 429 hatalarının günlükte görünmesi, düşük mesaj sıklığı, ses modeli indirme düzeltmesi",
-                     "tarih":  "2026-12-16 00:49",
-                     "apk":  {
-                                 "url":  "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.4.12/AkilliEv-1.4.12.apk",
-                                 "sha256":  "0b74607806a9d79857e8f2f0a0929f2e3c31c5181be734182c309d53c2e74f57"
-                             }
-                 }
+    "hizlinot": {
+        "kod": 12,
+        "surum": "1.8.1",
+        "notlar": "Saatte (Galaxy Watch) alarm titreşimi daha uzun ve belirgin, alarm sürerken saat bildirimi 20 saniyede bir yenilenir",
+        "tarih": "2026-12-16 12:40",
+        "tam": {
+            "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.8.1/HizliNot-1.8.1-tam.apk",
+            "sha256": "a80dc30936fc7b22fccba0092dc273c5a0b200782942bd518ae7cc1bce164d6b"
+        },
+        "sade": {
+            "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.8.1/HizliNot-1.8.1-sade.apk",
+            "sha256": "7f87c18c107d4e35b7fb55173c5c87a93c7d77a9e84019586281f7d9433bd611"
+        }
+    },
+    "akilliev": {
+        "kod": 2020,
+        "surum": "1.5.0",
+        "notlar": "1.5.0: yatay PhoneBox arayüzü, kamera yapay zekası (kişi/poz/yatak bölgesi), sınırsız cihaz ve keşif, sahneler ve ikonlar, PC uyandırma gecikmesi ve Tanı ekranı, S24 yayın ayrımı",
+        "tarih": "2026-12-16 13:00",
+        "apk": {
+            "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.5.0/AkilliEv-1.5.0.apk",
+            "sha256": "3076af33d5705bf810449650494c9ef54e09ed63a40fdda6e558960c01d5e56e"
+        }
+    }
 }
