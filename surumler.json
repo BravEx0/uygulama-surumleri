@@ -14,13 +14,13 @@
         }
     },
     "akilliev": {
-        "kod": 2021,
-        "surum": "1.5.1",
-        "notlar": "1.5.1: kamera analizi yüz modeli olmadan da çalışır, durağan kişi taraması (kamera sistemi düzeltmesi)",
-        "tarih": "2026-12-16 14:00",
+        "kod": 2022,
+        "surum": "1.5.2",
+        "notlar": "1.5.2: Akıllı analiz ayarı açılınca hemen başlar (yeniden açmaya gerek yok); ses dinleme kamera analiziyle birlikte kapanmaz",
+        "tarih": "2026-12-16 14:55",
         "apk": {
-            "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.5.1/AkilliEv-1.5.1.apk",
-            "sha256": "0290b8c9e611b40896dc76627122f14689c90dd8908f5956a4a0fdd64b7dfb7e"
+            "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.5.2/AkilliEv-1.5.2.apk",
+            "sha256": "3e791a80180ddd34742cc9b42e762c044c40d3c321db70525ea7fb8d7d02ff27"
         }
     }
 }
