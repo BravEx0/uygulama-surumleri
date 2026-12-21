@@ -14,13 +14,13 @@
     }
   },
   "akilliev": {
-    "kod": 2030,
-    "surum": "1.7.1",
-    "notlar": "1.7.1: İki telefona da 1.7.1 kurun. Ayar eşitlemesi sağlamlaştı: kamera parolası diğer telefona doğru geçer, eski sürümden gelen ayar yenileri geri almaz, aynı anda farklı cihaz düzenlemeleri birleşir, çakışmada Durum sayfasında uyarı çıkar. Bilgisayar prizi koruması: bilgisayar açıkken (ajan yanıt verirken) priz hiçbir sahne, otomasyon ya da uzak komutla kesilmez; Aç, prizi yalnız bilgisayarın kapalı olduğu ölçümle (düşük watt) kanıtlıyken kapat-aç yapar, yoksa yalnız Wake-on-LAN. Ev dışında bilgisayara doğrudan bağlanılmaz. Yatay PhoneBox panelinde Cano durum küresi ve canlı altyazı; bilgisayar panelinde canlı kamera. Ayarlar'da çift alkışla uyandırma ve hassasiyet. Yatay sayfalar arası kaydırma ve küçük ekranda güç düğmeleri düzeltildi. PC ajanı 2.0 (masaüstü kurulum dosyasıyla ayrıca kurulur): oturum dosyaları hiç okunmaz, güvenli güncelleme.",
-    "tarih": "2026-12-22 02:25",
+    "kod": 2031,
+    "surum": "1.7.2",
+    "notlar": "1.7.2: İki telefona da 1.7.2 kurun. Yatay PhoneBox panelinde kısayol tuşlarında bilgisayardaki gerçek uygulama simgeleri (PC ajanı 2.0 gerekir), ses tuşlarıyla sayfa değiştirme (panel kapalıyken tuşlar normal), yalnız görünen sayfa veri çeker, ev dışında da son kısayol listesi görünür. Panel açılış güvenliği: tek kullanımlık geçiş kodu. Bilgisayar panelinde kamera akışı takılmaz. İki telefon aynı anda aynı ayarı değiştirip biri atılırsa Durum sayfasında uyarı çıkar. Bilgisayar prizi elle açılınca \"kesildi\" işareti temizlenir. PC ajanı: okunur proje adları, tepsi hatası kurulumu geri aldırmaz, geri almada güvenlik duvarı ve klasör izinleri de döner.",
+    "tarih": "2026-12-22 04:00",
     "apk": {
-      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.1/AkilliEv-1.7.1.apk",
-      "sha256": "ca368784642d7d1862468870e3574969a6960ebc5511b3ec422ce042510e81bc"
+      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.2/AkilliEv-1.7.2.apk",
+      "sha256": "d011982eadaf4a5a58796777b7735428d3966c7f5ad9f30cb0a0a2829829f7d1"
     }
   }
 }
