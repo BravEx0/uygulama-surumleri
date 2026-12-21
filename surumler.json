@@ -17,7 +17,7 @@
     "kod": 2029,
     "surum": "1.7.0",
     "notlar": "1.7.0: Yatay ekranda PhoneBox tarzı yeni panel (açılmazsa klasik panoya döner). Telefonlar arası ayar eşitlemesi yenilendi (iki telefona da 1.7.0 kurun). Alarm artık yataktan kalkıp yüzün tanınmadan kapanmıyor; ekranı açmak ya da susturmak yalnız 5 dk erteler. Sıfırlanan Xiaomi cihazı listeden kaybolmuyor, keşifte yeni IP/token ile onarılabiliyor. Otomasyon kurallarında 7 hata düzeltildi. Cano sabit cümleleri yeni doğal sesle (Helena) konuşuyor; \"heyecanlı\" gibi sözcükler artık uyandırmıyor; çift alkışla uyandırma altyapısı (ayarı sonraki sürümde). Kamera kayıt kotasına 20/40 GB, panelde SD kart notu. Bilgisayar açıkken prizi otomasyonlarla kesilmez.",
-    "tarih": "2026-12-22 01:05",
+    "tarih": "2026-12-22 00:24",
     "apk": {
       "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.0/AkilliEv-1.7.0.apk",
       "sha256": "092c3c6091a456d5fa641a1ef908fbd965652901a41fc8acbc1b42d9fc794ce2"
