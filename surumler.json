@@ -1,1 +1,26 @@
-{"hizlinot": {"kod": 2013, "surum": "1.9.0", "notlar": "Banka bildirimleri (Denizbank, Yapı Kredi) mağaza adı ve tutarla otomatik Harcama olur; şüpheliler Kontrol et listesine düşer (Ayarlar'dan aç/kapat, banka seç). Alarm saatte de titreşir ve kapatılabilir, 20:00 mesai uyarısı ve otomatik güncelleme sağlamlaştırıldı.", "tarih": "2026-12-16 17:23", "tam": {"url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.9.0/HizliNot-1.9.0-tam.apk", "sha256": "B14047D44DFEE3039197CEC15D72C08B4B8A2C90E51C243A719DA2466E404C9F"}, "sade": {"url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.9.0/HizliNot-1.9.0-sade.apk", "sha256": "6B3A7FE92E31F1DAB2157E47150DFA274DC87C88B77F7C06EC08EED5753D8EC4"}}, "akilliev": {"kod": 2028, "surum": "1.6.4", "notlar": "1.6.4: Bilgisayardan Akıllı Ev paneli açılıyor (panel sayfası pakete eklendi). Elle kayıt geriye dönük: '30 sn' düğmesi ve 'Cano 30 saniyelik kamera kaydı al' son 30 saniyeyi kaydeder; Cano sonucu söyler. PC tepsi simgesi: eski süreç kapatılıp logolu simge açılır, menü hatası düzeldi.", "tarih": "2026-12-18 02:00", "apk": {"url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.6.4/AkilliEv-1.6.4.apk", "sha256": "2b4355b8b4dcdd95f1837c9fb80cfed3fd984bed45db50ac769bd2a493bdab53"}}}
+{
+  "hizlinot": {
+    "kod": 2013,
+    "surum": "1.9.0",
+    "notlar": "Banka bildirimleri (Denizbank, Yapı Kredi) mağaza adı ve tutarla otomatik Harcama olur; şüpheliler Kontrol et listesine düşer (Ayarlar'dan aç/kapat, banka seç). Alarm saatte de titreşir ve kapatılabilir, 20:00 mesai uyarısı ve otomatik güncelleme sağlamlaştırıldı.",
+    "tarih": "2026-12-16 17:23",
+    "tam": {
+      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.9.0/HizliNot-1.9.0-tam.apk",
+      "sha256": "B14047D44DFEE3039197CEC15D72C08B4B8A2C90E51C243A719DA2466E404C9F"
+    },
+    "sade": {
+      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/hizlinot-v1.9.0/HizliNot-1.9.0-sade.apk",
+      "sha256": "6B3A7FE92E31F1DAB2157E47150DFA274DC87C88B77F7C06EC08EED5753D8EC4"
+    }
+  },
+  "akilliev": {
+    "kod": 2029,
+    "surum": "1.7.0",
+    "notlar": "1.7.0: Yatay ekranda PhoneBox tarzı yeni panel (açılmazsa klasik panoya döner). Telefonlar arası ayar eşitlemesi yenilendi (iki telefona da 1.7.0 kurun). Alarm artık yataktan kalkıp yüzün tanınmadan kapanmıyor; ekranı açmak ya da susturmak yalnız 5 dk erteler. Sıfırlanan Xiaomi cihazı listeden kaybolmuyor, keşifte yeni IP/token ile onarılabiliyor. Otomasyon kurallarında 7 hata düzeltildi. Cano sabit cümleleri yeni doğal sesle (Helena) konuşuyor; \"heyecanlı\" gibi sözcükler artık uyandırmıyor; çift alkışla uyandırma altyapısı (ayarı sonraki sürümde). Kamera kayıt kotasına 20/40 GB, panelde SD kart notu. Bilgisayar açıkken prizi otomasyonlarla kesilmez.",
+    "tarih": "2026-12-22 01:05",
+    "apk": {
+      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.0/AkilliEv-1.7.0.apk",
+      "sha256": "092c3c6091a456d5fa641a1ef908fbd965652901a41fc8acbc1b42d9fc794ce2"
+    }
+  }
+}
