@@ -14,13 +14,13 @@
     }
   },
   "akilliev": {
-    "kod": 2037,
-    "surum": "1.7.5",
-    "notlar": "1.7.5: İki telefona da kurun. Arayüz akıcılığı belirgin düzeldi (gizli paneldeyken Cano küresi artık tüm uygulamayı yeniden çizmiyordu). Asistan Cano kendiliğinden uyanıp \"anlamadım\" demiyor; yalnız net \"Cano\" çağrısında uyanır. Klima eklenirken çıkan \"EC\" hatası giderildi (klima yerelden; Ayarlar değil Cihazlar > Klima > Yerel IP). KURULUMDAN SONRA: yatak bölgesini kontrol edin; klimada yerel bağlantı bazı modellerde cihazın SmartThings anahtarını ister.",
-    "tarih": "2026-12-23 00:55",
+    "kod": 2038,
+    "surum": "1.7.6",
+    "notlar": "1.7.6: Kamera artık sizi daha güvenilir tanır (yüz eşiği düşürüldü); tanıdığında sabit kalır, tanımadığı kişiyi takip eder. Önceki düzeltmeler de içinde: arayüz akıcılığı, Cano kendiliğinden konuşmuyor, klima EC hatası. Not: hava temizleyici ve klima yerel bağlantısı sonraki güncellemede.",
+    "tarih": "2026-12-23 01:38",
     "apk": {
-      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.5/AkilliEv-1.7.5.apk",
-      "sha256": "76eb79c41add4f0bf585c2e91c9548128da5b986b079bd27086ca0bc9b624e80"
+      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.6/AkilliEv-1.7.6.apk",
+      "sha256": "db9d919d9f659bebffd02b1973d215e23b23f9e02854d8824ce75e02a369bef9"
     }
   }
 }
