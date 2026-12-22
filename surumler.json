@@ -14,13 +14,13 @@
     }
   },
   "akilliev": {
-    "kod": 2032,
-    "surum": "1.7.3",
-    "notlar": "1.7.3: İki telefona da 1.7.3 kurun. Ekran artık sürekli açık kalmaz (isteyene \"Ekranı açık tut\" ayarı). Panel dikeyde ve yatayda aynı 6 sayfa, ham hata kodları yok, RAM görünür, döndürünce yer korunur. Alarm telefon, saat uygulaması ve merkez arasında ortak listede; alarm silmek ikinci dokunuş ister. Kamera açılınca görülen çökme giderildi, kamera sayfası izlerken kapanmaz, hareket kaydı hareket sürdükçe devam eder. Asistan tek sesle konuşur. Hava temizleyici için \"Xiaomi hesabından al\" adımı eklendi. Saat alarmı duman alarmı sanılmaz.",
-    "tarih": "2026-12-22 17:42",
+    "kod": 2035,
+    "surum": "1.7.4",
+    "notlar": "1.7.4: İki telefona da kurun. Arayüz koyu-kırmızı temaya geçti, panel daha hızlı açılır, asistanın eksik cümleleri tamamlandı. Kamera tanımadığı kişiyi takip eder, sizi tanıyınca sabit kalır; \"Son 30 sn yi kaydet\" geriye dönük çalışır, eski kayıtlar aylık temizlenir. Yatak bölgesinde \"Temizle\" artık kayıtlıyı silmez (silme onaylı ve geri alınır). Güvenlik: dışarıdayken kameranın gördüğü hareket yanlışlıkla yok sayılmaz. Klima artık ek cihaz olmadan ev ağından yönetilir (Ayarlar > Klima > Yerel IP). KURULUMDAN SONRA: yatak bölgesini yeniden çizin; klima için Yerel IP girin; hava temizleyici için Xiaomi hesabına girin.",
+    "tarih": "2026-12-22 23:41",
     "apk": {
-      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.3/AkilliEv-1.7.3.apk",
-      "sha256": "769a406c11536db989b5079cb3b00992c83d1861b61446d86133e2ddf408c9e2"
+      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.4/AkilliEv-1.7.4.apk",
+      "sha256": "7a03fe6b79588d399a7cbb33dd672606365a0ce7be0db48792cfe37f701e3af4"
     }
   }
 }
