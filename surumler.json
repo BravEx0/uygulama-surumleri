@@ -14,13 +14,13 @@
     }
   },
   "akilliev": {
-    "kod": 2035,
-    "surum": "1.7.4",
-    "notlar": "1.7.4: İki telefona da kurun. Arayüz koyu-kırmızı temaya geçti, panel daha hızlı açılır, asistanın eksik cümleleri tamamlandı. Kamera tanımadığı kişiyi takip eder, sizi tanıyınca sabit kalır; \"Son 30 sn yi kaydet\" geriye dönük çalışır, eski kayıtlar aylık temizlenir. Yatak bölgesinde \"Temizle\" artık kayıtlıyı silmez (silme onaylı ve geri alınır). Güvenlik: dışarıdayken kameranın gördüğü hareket yanlışlıkla yok sayılmaz. Klima artık ek cihaz olmadan ev ağından yönetilir (Ayarlar > Klima > Yerel IP). KURULUMDAN SONRA: yatak bölgesini yeniden çizin; klima için Yerel IP girin; hava temizleyici için Xiaomi hesabına girin.",
-    "tarih": "2026-12-22 23:41",
+    "kod": 2037,
+    "surum": "1.7.5",
+    "notlar": "1.7.5: İki telefona da kurun. Arayüz akıcılığı belirgin düzeldi (gizli paneldeyken Cano küresi artık tüm uygulamayı yeniden çizmiyordu). Asistan Cano kendiliğinden uyanıp \"anlamadım\" demiyor; yalnız net \"Cano\" çağrısında uyanır. Klima eklenirken çıkan \"EC\" hatası giderildi (klima yerelden; Ayarlar değil Cihazlar > Klima > Yerel IP). KURULUMDAN SONRA: yatak bölgesini kontrol edin; klimada yerel bağlantı bazı modellerde cihazın SmartThings anahtarını ister.",
+    "tarih": "2026-12-23 00:55",
     "apk": {
-      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.4/AkilliEv-1.7.4.apk",
-      "sha256": "7a03fe6b79588d399a7cbb33dd672606365a0ce7be0db48792cfe37f701e3af4"
+      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.5/AkilliEv-1.7.5.apk",
+      "sha256": "76eb79c41add4f0bf585c2e91c9548128da5b986b079bd27086ca0bc9b624e80"
     }
   }
 }
