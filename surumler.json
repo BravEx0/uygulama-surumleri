@@ -14,13 +14,13 @@
     }
   },
   "akilliev": {
-    "kod": 2038,
-    "surum": "1.7.6",
-    "notlar": "1.7.6: Kamera artık sizi daha güvenilir tanır (yüz eşiği düşürüldü); tanıdığında sabit kalır, tanımadığı kişiyi takip eder. Önceki düzeltmeler de içinde: arayüz akıcılığı, Cano kendiliğinden konuşmuyor, klima EC hatası. Not: hava temizleyici ve klima yerel bağlantısı sonraki güncellemede.",
-    "tarih": "2026-12-23 01:38",
+    "kod": 2042,
+    "surum": "1.7.8",
+    "notlar": "1.7.8: Klima artık SmartThings rutinleriyle ücretsiz açılıp kapanıyor. Bilgisayar kapanırken kamera prizi artık kesilmiyor; kamera 10 dakikadan uzun koparsa bildirim gelir. Hareket izleme ekranda durumunu söylüyor (\"Evdeyken de izle\", evde uyurken izlemez). Dikeyde 4 sekme; yatay panele klima, ampul, Son 30 sn ve bilgisayar güç düğmeleri eklendi. Kayıtları dışarıdan izleme ve ayar eşitleme düzeltmeleri de içinde.",
+    "tarih": "2026-12-23 14:20",
     "apk": {
-      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.6/AkilliEv-1.7.6.apk",
-      "sha256": "db9d919d9f659bebffd02b1973d215e23b23f9e02854d8824ce75e02a369bef9"
+      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.8/AkilliEv-1.7.8.apk",
+      "sha256": "61e1016241890d69c909a0585506a908b895146eb1008bc24a335f9cafe14c28"
     }
   }
 }
