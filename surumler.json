@@ -22,5 +22,15 @@
       "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.9/AkilliEv-1.7.9.apk",
       "sha256": "e6972f531825ddfaa35af85f1a7d071177225eefd07d51c9fe2d60d1f2b24847"
     }
+  },
+  "gikasistan": {
+    "kod": 2,
+    "surum": "1.1.0",
+    "notlar": "Başlangıç ve bitiş tarihi; TAM EŞLEŞTİ / EKSİK VEYA HATALI klasörleri ve DURUM.txt; kişi başı TÜM BELGELER PDF; çok sayfalı TIFF; gerçek başvurularla iyileştirilmiş okuma; otomatik güncelleme.",
+    "tarih": "2026-12-24 02:24",
+    "tam": {
+      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/gikasistan-v1.1.0/GIK-Asistan-1.1.0.apk",
+      "sha256": "5C1EEAC3FB6C056344AA0E58F4BE81161CE05F89A5F6A344CBFE3926A94B2726"
+    }
   }
 }
