@@ -24,13 +24,13 @@
     }
   },
   "gikasistan": {
-    "kod": 3,
-    "surum": "1.2.0",
-    "notlar": "Özel isim; kişi başı ZIP (İsim Soyisim - TC); Geçmiş ve Ad/TC düzeltme; el yazısı okuma iyileştirildi (emin olunmayan 'kontrol et'); dosya, klasör ve ZIP ekleme; büyük taramalar küçültülür; 16 saat kontrolü kaldırıldı.",
-    "tarih": "2026-12-24 10:25",
+    "kod": 4,
+    "surum": "1.3.0",
+    "notlar": "Analiz başka uygulamaya geçince de sürer, bitince bildirim gelir; çıktı ZIP değil, İndirilenler'e normal klasör (mail için ZIP paylaş düğmesi duruyor); SGK için hizmet dökümü gerekir, işe giriş bildirgesi geçmez, süre ay hesabıyla; form başlıkları ad sanılmaz, dosya adındaki adla karşılaştırılır; fazla belge klasöre 'Fazla - ...' adıyla konur.",
+    "tarih": "2026-12-24 13:08",
     "tam": {
-      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/gikasistan-v1.2.0/GIK-Asistan-1.2.0.apk",
-      "sha256": "1B2C8A16FA8CC14DD39E2AC1A1A111C3D428A2735586F458565657BF5321E91E"
+      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/gikasistan-v1.3.0/GIK-Asistan-1.3.0.apk",
+      "sha256": "D4AD5E5F9DD5C124F7689C5F5B1B3A5BCF9C574C71604543B58CA7FAF1827E44"
     }
   }
 }
