@@ -14,13 +14,13 @@
     }
   },
   "akilliev": {
-    "kod": 2043,
-    "surum": "1.7.9",
-    "notlar": "1.7.9: Cano gürültülü odada da uyanıyor (\"cano\"dan önceki fan/klavye sesi engellemiyor), çift alkışla komut veriliyor. Alarm nerede kurulursa kurulsun odadaki merkez telefonda vaktinde çalar ve yalnız oradaki Kalktım ile kapanır; sesle ya da evdeyken ana telefondan susmaz. Kamera sayfasında son olaylara dokununca video açılıyor, hava kartı kaldırıldı. Cihazlar sayfasında klima solda; klima düğmeleri Güç, Sıcaklık, Mod, Fan diye gruplu. Bilgisayar paneli yine ana sekmede.",
-    "tarih": "2026-12-23 22:50",
+    "kod": 2044,
+    "surum": "1.7.10",
+    "notlar": "1.7.10: Yatak bölgesi ekranındaki kamera görüntüsü ana telefona merkezden doğrudan geliyor; \"Yeniden çiz\" düğmesi eklendi. Cano adını daha iyi tanıyor, söz yarım kesilmiyor, duyunca kısa bir bip veriyor. \"Spotify aç\", \"film aç\" (Netflix), \"müziği duraklat\" gibi komutlar anlaşılıyor. Bilgisayarı ya da her şeyi kapatmadan ve evden çıktım'dan önce sesli onay istiyor; uzun, anlamsız sözler komut sayılmıyor.",
+    "tarih": "2026-12-26 01:09",
     "apk": {
-      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.9/AkilliEv-1.7.9.apk",
-      "sha256": "e6972f531825ddfaa35af85f1a7d071177225eefd07d51c9fe2d60d1f2b24847"
+      "url": "https://github.com/BravEx0/uygulama-surumleri/releases/download/akilliev-v1.7.10/AkilliEv-1.7.10.apk",
+      "sha256": "dcfc1cb8dc4b1cd13dc208cff9365c1d395cdb7eea7d7b75eb04b49e474705fc"
     }
   },
   "gikasistan": {
